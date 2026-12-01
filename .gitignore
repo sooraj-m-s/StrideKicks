@@ -3,3 +3,4 @@ env_stridekicks
 *.pyc
 __pycache__/
 
+staticfiles/
